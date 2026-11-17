@@ -1,5 +1,3 @@
-﻿using System.Globalization;
-
 namespace _1KB9_GitDemo
 {
     internal class Program
